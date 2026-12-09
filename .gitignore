@@ -4,6 +4,7 @@
 __pycache__/
 *.py[cod]
 *.db
+*.db-journal
 node_modules/
 .next/
 out/
