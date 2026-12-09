@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+pypdf
+python-multipart
+python-dotenv
+openai
+rank-bm25
+mcp
+httpx
